@@ -1,5 +1,5 @@
 import React from 'react';
-import { Routes, Route } from 'react-router-dom';
+import { Routes, Route, useLocation } from 'react-router-dom';
 import HomePage from './pages/HomePage';
 import ProjectsPage from './pages/ProjectsPage';
 import WritingPage from './pages/WritingPage';
@@ -19,9 +19,12 @@ import {
 } from "@tabler/icons-react";
 
 const App = () => {
+  const location = useLocation();
+  const isDeskHome = location.pathname === '/';
+
   const navItems = [
     {
-      title: "Home",
+      title: "Desk",
       icon: <IconHome className="h-full w-full text-neutral-300" />,
       href: "/",
     },
@@ -53,17 +56,20 @@ const App = () => {
   ];
 
   return (
-    <div className="min-h-screen font-sans relative bg-[#05060b] text-gray-300 transition-colors duration-300 flex flex-col">
+    <div className="min-h-screen font-sans relative bg-[#0e1418] text-[#f4efe8] flex flex-col">
       <ScrollToTop />
-      <div className="vignette-glow"></div>
 
       <div className="relative z-10 flex-1 flex flex-col">
-        <div className="fixed bottom-6 right-6 z-[5000] md:hidden">
-          <FloatingDock mobileClassName="" items={navItems} />
-        </div>
-        <div className="hidden md:block">
-          <FloatingDock desktopClassName="fixed bottom-4" items={navItems} />
-        </div>
+        {!isDeskHome && (
+          <>
+            <div className="fixed bottom-6 right-6 z-[5000] md:hidden">
+              <FloatingDock mobileClassName="" items={navItems} />
+            </div>
+            <div className="hidden md:block">
+              <FloatingDock desktopClassName="fixed bottom-4" items={navItems} />
+            </div>
+          </>
+        )}
 
         <Routes>
           <Route path="/" element={<HomePage />} />

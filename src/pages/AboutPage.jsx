@@ -48,13 +48,13 @@ const AboutPage = () => {
 
                         <Reveal delay={0.2}>
                             <p className="text-gray-300 text-lg leading-relaxed">
-                                Hi! I'm <span className="text-primary-400 font-semibold">Axel</span>, an Information Systems student at ITENAS and a passionate Full-Stack Developer based in Indonesia.
+                                Hi! I'm <span className="text-primary-400 font-semibold">Axel</span>, an Information Systems graduate from ITENAS (GPA 3.78), currently working as IT Application Support at PT Praweda Sarana Informatika, and a Full-Stack Developer based in Indonesia.
                             </p>
                         </Reveal>
 
                         <Reveal delay={0.3}>
                             <p className="text-gray-400 leading-relaxed">
-                                To me, lines of code and lines of poetry aren't so different—both require structure, logic, and a touch of soul. While I spend my days building robust web applications and solving complex problems, I dedicate my nights to exploring the depths of human emotion through eccentric poetry and anti-mainstream narratives.
+                                To me, lines of code and lines of poetry are not so different: both require structure, logic, and a touch of soul. While I spend my days building robust web applications and solving complex problems, I dedicate my nights to exploring the depths of human emotion through eccentric poetry and anti-mainstream narratives.
                             </p>
                         </Reveal>
 

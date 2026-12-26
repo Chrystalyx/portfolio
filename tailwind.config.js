@@ -7,7 +7,28 @@ export default {
   ],
   theme: {
     extend: {
+      fontFamily: {
+        sans: ['"DM Sans"', 'system-ui', 'sans-serif'],
+        serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+        hand: ['"Caveat"', 'cursive'],
+        mono: ['"DM Mono"', 'ui-monospace', 'monospace'],
+      },
       colors: {
+        desk: {
+          bg: '#0e1418',
+          surface: '#152026',
+          elevated: '#1c2a32',
+        },
+        paper: {
+          cream: '#f3ece2',
+          warm: '#ebe1d3',
+          ink: '#222b2e',
+          muted: '#586569',
+        },
+        brass: {
+          DEFAULT: '#d4a259',
+          soft: '#e5c185',
+        },
         teal: {
           900: '#061E29',
           700: '#1D546D',

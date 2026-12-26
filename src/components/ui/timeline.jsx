@@ -52,7 +52,7 @@ export const Timeline = ({
 
     return (
         (<div
-            className="w-full bg-neutral-950 font-sans md:px-10"
+            className="w-full bg-[#0e1418] font-sans md:px-10"
             ref={containerRef}>
             <div className="max-w-7xl mx-auto py-20 px-4 md:px-8 lg:px-10">
                 <h2 className="text-3xl font-bold text-white mb-4">
@@ -101,7 +101,7 @@ export const Timeline = ({
                             height: heightTransform,
                             opacity: opacityTransform,
                         }}
-                        className="absolute inset-x-0 top-0  w-[2px] bg-gradient-to-t from-purple-500 via-blue-500 to-transparent from-[0%] via-[10%] rounded-full" />
+                        className="absolute inset-x-0 top-0 w-[2px] bg-[#5f9598] rounded-full" />
                 </div>
             </div>
         </div>)

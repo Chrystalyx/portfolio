@@ -1,18 +1,8 @@
 import React from 'react';
-import Hero from '../components/Hero';
-import Skills from '../components/Skills';
-import Experience from '../components/Experience';
-import Footer from '../components/Footer';
+import DeskExperience from '../components/desk/DeskExperience';
 
 const HomePage = () => {
-    return (
-        <>
-            <Hero />
-            <Skills />
-            <Experience />
-            <Footer />
-        </>
-    );
+  return <DeskExperience />;
 };
 
 export default HomePage;

@@ -1,65 +1,175 @@
 [
-    {
-        "year": "Apr 2025 - Present",
-        "role": "Leader of Academic Division",
-        "company": "Himpunan Mahasiswa Sistem Informasi (HIMSI) ITENAS",
-        "desc": "Oversaw the Academic Division, focusing on enhancing educational initiatives within the organization.",
-        "logo": null
-    },
-    {
-        "year": "Oct 2025 - Jan 2026",
-        "role": "Mobile Information System Laboratory Assistant",
-        "company": "Institut Teknologi Nasional (ITENAS)",
-        "desc": "Assisted Mobile Information Systems labs using Flutter, Dart, and Firebase.",
-        "logo": null
-    },
-    {
-        "year": "Sep 2025 - Dec 2025",
-        "role": "Leader of Event Division",
-        "company": "Himpunan Mahasiswa Sistem Informasi (HIMSI) ITENAS",
-        "desc": "Oversaw the Event Division, focusing on organizing and executing various events for the organization.",
-        "logo": null
-    },
-    {
-        "year": "Jul 2025 - Aug 2025",
-        "role": "Full-Stack Developer",
-        "company": "PT. Triwanta Santika",
-        "desc": "Engaged in full-stack development, focusing on both front-end and back-end solutions for various projects.",
-        "logo": null
-    },
-    {
-        "year": "Feb 2025 - Jun 2025",
-        "role": "Software Engineering Laboratory Assistant",
-        "company": "Institut Teknologi Nasional (ITENAS)",
-        "desc": "Supported students in understanding software engineering principles through practical guidance and mentorship.",
-        "logo": null
-    },
-    {
-        "year": "Aug 2023 - Mar 2025",
-        "role": "Member of Academic Division",
-        "company": "Himpunan Mahasiswa Sistem Informasi (HIMSI) ITENAS",
-        "desc": "Contributed to the Academic Division by actively participating in initiatives aimed at enhancing the educational experience for members.",
-        "logo": null
-    },
-    {
-        "year": "Sep 2024 - Jan 2025",
-        "role": "Student (Mobile Development Cohort)",
-        "company": "Bangkit Academy led by Google, Tokopedia, Gojek, & Traveloka",
-        "desc": "Engaged in a program at Bangkit Academy, focusing on mobile development and related technologies.",
-        "logo": null
-    },
-    {
-        "year": "Sep 2024 - Jan 2025",
-        "role": "Object-Oriented Programming Laboratory Assistant",
-        "company": "Institut Teknologi Nasional (ITENAS)",
-        "desc": "Served as a mentor in Object-Oriented Programming, focusing on student understanding and practical application.",
-        "logo": null
-    },
-    {
-        "year": "Sep 2024 - Oct 2024",
-        "role": "Leader of Liaison Officer Division",
-        "company": "Himpunan Mahasiswa Sistem Informasi (HIMSI) ITENAS",
-        "desc": "Oversaw the Liaison Officer Division, focusing on stakeholder communication and event management.",
-        "logo": null
-    }
+  {
+    "year": "Dec 2026 - Present",
+    "role": "Information Technology Application Support",
+    "company": "PT Praweda Sarana Informatika",
+    "type": "Contract • On-site",
+    "location": "West Jakarta, Indonesia",
+    "desc": "Contract Information Technology Application Support role based in West Jakarta, Indonesia.",
+    "highlights": [],
+    "skills": [],
+    "logo": null
+  },
+  {
+    "year": "Feb 2026 - Jun 2026",
+    "role": "Web-Based Information System Laboratory Assistant",
+    "company": "Institut Teknologi Nasional (ITENAS)",
+    "type": "Part-time • On-site",
+    "location": "Bandung, West Java, Indonesia",
+    "desc": "Part-time laboratory assistant supporting Web-Based Information System practicums in Bandung.",
+    "highlights": [],
+    "skills": [],
+    "logo": null
+  },
+  {
+    "year": "Feb 2026 - May 2026",
+    "role": "Full Stack Developer",
+    "company": "ABC Group Teknologi Indonesia",
+    "type": "Internship • Hybrid",
+    "location": "Bandung, West Java, Indonesia",
+    "desc": "Hybrid Full Stack Developer internship in Bandung.",
+    "highlights": [],
+    "skills": [],
+    "logo": null
+  },
+  {
+    "year": "Oct 2025 - Jan 2026",
+    "role": "Mobile Information System Laboratory Assistant",
+    "company": "Institut Teknologi Nasional (ITENAS)",
+    "type": "Part-time • On-site",
+    "location": "Bandung, West Java, Indonesia",
+    "desc": "Assisted Mobile Information Systems labs using Flutter, Dart, and Firebase.",
+    "highlights": [
+      "Mentored students in cross-platform development with Flutter (state management, navigation, asynchronous programming).",
+      "Supported practical assignments, debugging UI and Firebase integrations (Auth, Firestore/Realtime Database, Storage).",
+      "Aligned lab materials with Flutter best practices and Firebase guidelines in collaboration with lecturers."
+    ],
+    "skills": ["Flutter", "Dart", "Firebase"],
+    "logo": null
+  },
+  {
+    "year": "Apr 2025 - Apr 2026",
+    "role": "Leader of Academic Division",
+    "company": "Himpunan Mahasiswa Sistem Informasi (HIMSI) ITENAS",
+    "type": "Full-time • Hybrid",
+    "location": "Bandung, Indonesia",
+    "desc": "Oversaw the Academic Division, focusing on enhancing educational initiatives within the organization.",
+    "highlights": [
+      "Led the Academic Division, implementing programs to support academic growth and development.",
+      "Facilitated workshops and seminars to improve members' understanding of various subjects.",
+      "Coordinated with faculty and external experts to provide relevant resources and knowledge.",
+      "Analyzed feedback to refine academic offerings and ensure alignment with members' needs."
+    ],
+    "skills": [],
+    "logo": null
+  },
+  {
+    "year": "Sep 2025 - Dec 2025",
+    "role": "Leader of Event Division",
+    "company": "Himpunan Mahasiswa Sistem Informasi (HIMSI) ITENAS",
+    "type": "Internship • Hybrid",
+    "location": "Bandung, Indonesia",
+    "desc": "Oversaw the Event Division, focusing on organizing and executing various events for the organization.",
+    "highlights": [
+      "Coordinated a diverse team to plan and execute events, ensuring all logistics were managed effectively.",
+      "Developed event schedules and managed budgets, resulting in successful and well-attended gatherings.",
+      "Established communication channels with sponsors and participants to enhance event participation and satisfaction.",
+      "Evaluated event outcomes through feedback, implementing improvements for future initiatives."
+    ],
+    "skills": ["Communication", "Time Management"],
+    "logo": null
+  },
+  {
+    "year": "Jul 2025 - Aug 2025",
+    "role": "Full Stack Developer",
+    "company": "PT. Triwanta Santika",
+    "type": "Internship • Hybrid",
+    "location": "Bandung, West Java, Indonesia",
+    "desc": "Engaged in full-stack development, focusing on both front-end and back-end solutions for various projects.",
+    "highlights": [
+      "Designed and implemented user-friendly interfaces, enhancing user experience and accessibility.",
+      "Developed server-side logic, ensuring smooth integration with front-end components.",
+      "Collaborated with cross-functional teams to deliver high-quality software solutions on time.",
+      "Optimized application performance, resulting in faster load times and improved efficiency.",
+      "Participated in code reviews, contributing to best practices and code quality assurance."
+    ],
+    "skills": ["Laravel", "Tailwind CSS"],
+    "logo": null
+  },
+  {
+    "year": "Feb 2025 - Jun 2025",
+    "role": "Software Engineering Laboratory Assistant",
+    "company": "Institut Teknologi Nasional (ITENAS)",
+    "type": "Part-time • On-site",
+    "location": "Bandung, West Java, Indonesia",
+    "desc": "Supported students in understanding software engineering principles through practical guidance and mentorship.",
+    "highlights": [
+      "Provided assistance in software engineering concepts to students, facilitating their comprehension of key topics.",
+      "Mentored peers in practical coding tasks, focusing on debugging methods and best practices in software development.",
+      "Collaborated with faculty to develop laboratory exercises that align with course objectives.",
+      "Evaluated student progress and provided constructive feedback to enhance learning outcomes."
+    ],
+    "skills": [],
+    "logo": null
+  },
+  {
+    "year": "Aug 2023 - Mar 2025",
+    "role": "Member of Academic Division",
+    "company": "Himpunan Mahasiswa Sistem Informasi (HIMSI) ITENAS",
+    "type": "Full-time • On-site",
+    "location": "Indonesia",
+    "desc": "Contributed to the Academic Division by actively participating in initiatives aimed at enhancing the educational experience for members.",
+    "highlights": [
+      "Assisted in organizing academic events and workshops to foster learning among members.",
+      "Collaborated with team members to identify and address educational needs within the organization.",
+      "Gathered feedback from participants to improve future academic offerings and events.",
+      "Supported the coordination of resources and materials for academic activities."
+    ],
+    "skills": [],
+    "logo": null
+  },
+  {
+    "year": "Sep 2024 - Jan 2025",
+    "role": "Student (Mobile Development Cohort)",
+    "company": "Bangkit Academy led by Google, Tokopedia, Gojek, & Traveloka",
+    "type": "Internship • Remote",
+    "location": "Indonesia",
+    "desc": "Engaged in a program at Bangkit Academy, focusing on mobile development and related technologies.",
+    "highlights": [
+      "Focused on mobile application development, incorporating machine learning and API integration.",
+      "Executed several projects that highlighted software engineering skills.",
+      "Gained practical experience in mobile technologies and their applications."
+    ],
+    "skills": ["Mobile Application Development", "Android Development"],
+    "logo": null
+  },
+  {
+    "year": "Sep 2024 - Jan 2025",
+    "role": "Object-Oriented Programming Laboratory Assistant",
+    "company": "Institut Teknologi Nasional (ITENAS)",
+    "type": "Part-time • On-site",
+    "location": "Bandung, West Java, Indonesia",
+    "desc": "Served as a mentor in Object-Oriented Programming, focusing on student understanding and practical application.",
+    "highlights": [
+      "Guided students in grasping essential concepts of Object-Oriented Programming through hands-on support.",
+      "Assisted learners with coding assignments and troubleshooting to enhance their programming skills.",
+      "Promoted the application of theoretical knowledge to real-world coding scenarios."
+    ],
+    "skills": ["Object-Oriented Programming (OOP)", "Java"],
+    "logo": null
+  },
+  {
+    "year": "Sep 2024 - Oct 2024",
+    "role": "Leader of Liaison Officer Division",
+    "company": "Himpunan Mahasiswa Sistem Informasi (HIMSI) ITENAS",
+    "type": "Internship • Hybrid",
+    "location": "Bandung, West Java, Indonesia",
+    "desc": "Oversaw the Liaison Officer Division, focusing on stakeholder communication and event management.",
+    "highlights": [
+      "Coordinated a team to facilitate effective communication among various stakeholders.",
+      "Organized multiple events by implementing thorough planning and teamwork, resulting in successful execution."
+    ],
+    "skills": ["Leadership", "Time Management"],
+    "logo": null
+  }
 ]
